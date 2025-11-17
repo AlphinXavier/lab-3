@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Toy Car Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>2016 Chevy Camaro - Toy Car Creator</h1>
+
+<p class="note">This small webpage lets me test my JavaScript constructor by making different versions of the Camaro model.</p>
+
+<div class="form-box">
+    <h2>Create a Camaro Object</h2>
+
+    
+    <label>Color:</label>
+    <input type="text" id="colorInput" placeholder="Candy Blue">
+
+    <label>Price ($):</label>
+    <input type="number" id="priceInput" value="19.99">
+
+    <label>Scale:</label>
+    <input type="text" id="scaleInput" value="1/24">
+
+    <label>Is Spoiler Included?</label>
+    <select id="spoilerInput">
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+    </select>
+
+    <button id="createBtn">Create Car</button>
+</div>
+
+<h2>Created Cars:</h2>
+<div id="carDisplay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
